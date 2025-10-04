@@ -1,0 +1,44 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fdf6ec;
+
+}
+
+header, footer {
+background: #3e2723;
+
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+main {
+  padding: 20px;
+  max-width: 800px;
+  margin: auto;
+  background: white;
+  border-radius: 10px;
+}
+.avatar {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%; /* делает фото круглым */
+  object-fit: cover;  /* чтобы не искажалось */
+  margin-bottom: 15px;
+}
+.btn {
+  display: inline-block;
+  background-color: #8b5e3c;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.btn:hover {
+  background-color: #0056b3;
+}
